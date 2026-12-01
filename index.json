@@ -17,11 +17,11 @@
   },
   {
     "name": "AGE",
-    "version": "1.5",
+    "version": "1.6",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1758092260000
+    "lastUpdate": 1793200411000
   },
   {
     "name": "akianime",
@@ -65,19 +65,19 @@
   },
   {
     "name": "giriGiriLove",
-    "version": "2.5",
+    "version": "2.7",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1791988046000
+    "lastUpdate": 1794578485000
   },
   {
     "name": "LMM",
-    "version": "2.3",
+    "version": "2.4",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1792049112000
+    "lastUpdate": 1794554226000
   },
   {
     "name": "mgnacg",
@@ -89,19 +89,19 @@
   },
   {
     "name": "moonci",
-    "version": "1.0",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1787975634000
+    "lastUpdate": 1792401354000
   },
   {
     "name": "mutefun",
-    "version": "1.4",
+    "version": "1.6",
     "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
+    "antiCrawlerEnabled": true,
     "author": "",
-    "lastUpdate": 1792059072000
+    "lastUpdate": 1793442148000
   },
   {
     "name": "MXdm",
@@ -118,6 +118,14 @@
     "antiCrawlerEnabled": false,
     "author": "",
     "lastUpdate": 1783910492000
+  },
+  {
+    "name": "TvTFun",
+    "version": "1.3",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1793182395000
   },
   {
     "name": "xfdmneo",
