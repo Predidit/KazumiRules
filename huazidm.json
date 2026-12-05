@@ -1,0 +1,62 @@
+{
+  "api": "8",
+  "type": "anime",
+  "name": "huazidm",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.huazidm.com",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.huazidm.com/api/videos",
+      "query": {
+        "q": "@keyword",
+        "page": "1",
+        "pageSize": "48"
+      }
+    },
+    "listPath": "$.list[*]",
+    "namePath": "$.vodName",
+    "sourcePath": "$.vodId"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.huazidm.com/api/videos/@source"
+    },
+    "format": "nested",
+    "roadsPath": "$.data.playSources[*]",
+    "roadNamePath": "$.sourceName",
+    "episodesPath": "$.episodes[*]",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "",
+    "episodePage": {
+      "url": "https://www.huazidm.com/#/anime/@source?from=@roadIndex&ep=@episodeNumber",
+      "query": {}
+    }
+  },
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}
