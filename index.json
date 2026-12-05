@@ -40,6 +40,14 @@
     "lastUpdate": 1794578485000
   },
   {
+    "name": "huazidm",
+    "version": "1.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1796476449000
+  },
+  {
     "name": "LMM",
     "version": "2.5",
     "useNativePlayer": true,
