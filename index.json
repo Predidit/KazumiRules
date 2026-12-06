@@ -49,11 +49,11 @@
   },
   {
     "name": "LMM",
-    "version": "2.5",
+    "version": "2.6",
     "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
+    "antiCrawlerEnabled": true,
     "author": "",
-    "lastUpdate": 1796215794000
+    "lastUpdate": 1796532635000
   },
   {
     "name": "mgnacg",
