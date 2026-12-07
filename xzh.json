@@ -1,0 +1,33 @@
+{
+  "api": "10",
+  "type": "anime",
+  "name": "xzh",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://xzhacg.com",
+  "searchURL": "https://xzhacg.com/search/@keyword/",
+  "searchList": "//div[@class='uk-animation-slide-bottom-small']",
+  "searchName": "//h3",
+  "searchResult": "//a",
+  "chapterRoads": "//div[@class='episode-grid']",
+  "chapterResult": "//button/ancestor::html//link[@rel='canonical'] | //a",
+  "referer": "",
+  "searchMode": "xpath",
+  "chapterMode": "xpath",
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}
