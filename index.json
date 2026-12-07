@@ -86,5 +86,13 @@
     "antiCrawlerEnabled": true,
     "author": "",
     "lastUpdate": 1793442148000
+  },
+  {
+    "name": "xzh",
+    "version": "1.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1796649647000
   }
 ]
