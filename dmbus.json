@@ -1,0 +1,33 @@
+{
+  "api": "1",
+  "type": "anime",
+  "name": "动漫巴士",
+  "version": "1.2",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://dmbus.cc/",
+  "searchURL": "https://dmbus.cc/s----------.html?wd=@keyword",
+  "searchList": "//ul[@class='v_list']/li",
+  "searchName": "//a[@class='title']",
+  "searchResult": "//a[@class='title']",
+  "chapterRoads": "//div[@id='play_list']/ul",
+  "chapterResult": "//a[text()='1']/parent::li/a | //a[text()='1']/parent::li/following-sibling::li/a | //a[text()='1']/parent::li/preceding-sibling::li/a | //li/a",
+  "referer": "",
+  "searchMode": "xpath",
+  "chapterMode": "xpath",
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}
