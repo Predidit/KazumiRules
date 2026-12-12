@@ -1,0 +1,75 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "次元城动画",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.cycani.org/",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cycani.org/api/videos/search",
+      "headers": {
+        "X-App-Name": "cyc_web"
+      },
+      "query": {
+        "q": "@keyword",
+        "zone_id": 1,
+        "page": 1,
+        "page_size": 20
+      }
+    },
+    "listPath": "$.data.list[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.video_id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cycani.org/api/videos/@source/sections",
+      "headers": {
+        "X-App-Name": "cyc_web"
+      },
+      "query": {
+        "player_code": "cychub",
+        "page": 1,
+        "page_size": 100
+      }
+    },
+    "format": "nested",
+    "roadsPath": "",
+    "roadNamePath": "",
+    "episodesPath": "$.data.list[*]",
+    "episodeNamePath": "$.title",
+    "episodeUrlPath": "",
+    "variables": {},
+    "episodePage": {
+      "url": "/anime/@source/play/@episodeNumber"
+    }
+  },
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
+}
