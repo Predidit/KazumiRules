@@ -2,7 +2,7 @@
   "api": "7",
   "type": "anime",
   "name": "LMM",
-  "version": "2.6",
+  "version": "2.7",
   "muliSources": true,
   "useWebview": true,
   "useNativePlayer": true,
@@ -27,7 +27,7 @@
     "captchaInput": "",
     "captchaButton": "//button[@id='smart-verify-btn']",
     "captchaDetectType": 2,
-    "captchaDetectValue": "<title>身份验证",
+    "captchaDetectValue": "statics/js/search.js",
     "captchaScript": ""
   }
 }
