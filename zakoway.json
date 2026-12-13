@@ -1,0 +1,74 @@
+{
+  "api": "9",
+  "type": "anime",
+  "name": "zakoway",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://zakoway.com",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": "https://zakoway.com/",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "POST",
+      "url": "https://api.bgm.tv/v0/search/subjects",
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json"
+      },
+      "query": {
+        "limit": 30
+      },
+      "bodyType": "json",
+      "body": {
+        "keyword": "@keyword",
+        "sort": "match",
+        "filter": {
+          "type": [2]
+        }
+      }
+    },
+    "listPath": "$.data[*]",
+    "namePath": "$.name_cn",
+    "sourcePath": "$.id",
+    "sourceTemplate": ""
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://api.bgm.tv/v0/episodes",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "query": {
+        "subject_id": "@source",
+        "type": 0,
+        "limit": 1000
+      }
+    },
+    "format": "nested",
+    "roadsPath": "",
+    "roadNamePath": "",
+    "episodesPath": "$.data[*]",
+    "episodeNamePath": "$.sort",
+    "episodeUrlPath": "$.sort",
+    "episodePage": {
+      "url": "https://zakoway.com/subject/@source",
+      "query": {
+        "ep": "@episodeUrl"
+      }
+    }
+  }
+}
