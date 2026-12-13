@@ -94,5 +94,13 @@
     "antiCrawlerEnabled": false,
     "author": "",
     "lastUpdate": 1796649647000
+  },
+  {
+    "name": "zakoway",
+    "version": "1.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797139780000
   }
 ]
