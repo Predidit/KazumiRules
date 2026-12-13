@@ -2,7 +2,7 @@
   "api": "9",
   "type": "anime",
   "name": "zakoway",
-  "version": "1.0",
+  "version": "1.1",
   "muliSources": false,
   "useWebview": true,
   "useNativePlayer": true,
@@ -17,13 +17,12 @@
   "searchResult": "",
   "chapterRoads": "",
   "chapterResult": "",
-  "referer": "https://zakoway.com/",
   "searchMode": "api",
   "chapterMode": "api",
   "searchApiConfig": {
     "request": {
       "method": "POST",
-      "url": "https://api.bgm.tv/v0/search/subjects",
+      "url": "https://api.bgmapi.com/v0/search/subjects",
       "headers": {
         "Accept": "application/json",
         "Content-Type": "application/json"
@@ -48,7 +47,7 @@
   "chapterApiConfig": {
     "request": {
       "method": "GET",
-      "url": "https://api.bgm.tv/v0/episodes",
+      "url": "https://api.bgmapi.com/v0/episodes",
       "headers": {
         "Accept": "application/json"
       },
