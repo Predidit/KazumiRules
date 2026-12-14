@@ -1,19 +1,60 @@
 {
-    "deprecated": true,
-    "api": "4",
-    "type": "anime",
-    "name": "cyfz",
-    "version": "1.0",
-    "muliSources": true,
-    "useWebview": true,
-    "useNativePlayer": true,
-    "userAgent": "",
-    "useLegacyParser": false,
-    "baseURL": "https://www.cyfz.vip/",
-    "searchURL": "https://www.cyfz.vip/search.html?wd=@keyword",
-    "searchList": "//div[4]/div/div[1]/div/div",
-    "searchName": "//div[3]/div[1]/div[1]/a",
-    "searchResult": "//div[3]/div[1]/div[1]/a",
-    "chapterRoads": "//div[5]/div[2]/div[2]/div/div/ul",
-    "chapterResult": "//li/a"
+  "api": "10",
+  "type": "anime",
+  "name": "cyfz",
+  "version": "1.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.cyfz.org",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cyfz.org/index.php/ajax/suggest",
+      "query": { "mid": "1", "wd": "@keyword", "limit": "30" }
+    },
+    "listPath": "$.list[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cyfz.org/api.php/app/video_detail",
+      "query": { "id": "@source" }
+    },
+    "format": "delimited",
+    "roadNamesPath": "$.data.vod_play_from",
+    "roadEpisodesPath": "$.data.vod_play_url",
+    "roadSeparator": "$$$",
+    "episodeSeparator": "#",
+    "fieldSeparator": "$",
+    "episodePage": {
+      "url": "https://www.cyfz.org/vodplay/@source-@episodeNumber-@roadNumber.html",
+      "query": {}
+    }
+  },
+  "antiCrawlerConfig": {
+    "enabled": false,
+    "captchaType": 1,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "",
+    "captchaDetectType": 1,
+    "captchaDetectValue": "",
+    "captchaScript": ""
+  }
 }
