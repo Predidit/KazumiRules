@@ -40,6 +40,14 @@
     "lastUpdate": 1797152170000
   },
   {
+    "name": "Fantuan",
+    "version": "3.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797221594000
+  },
+  {
     "name": "giriGiriLove",
     "version": "2.7",
     "useNativePlayer": true,
