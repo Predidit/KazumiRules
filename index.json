@@ -16,6 +16,14 @@
     "lastUpdate": 1793200411000
   },
   {
+    "name": "cyfz",
+    "version": "1.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797219464000
+  },
+  {
     "name": "dalvdm",
     "version": "1.2",
     "useNativePlayer": true,
