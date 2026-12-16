@@ -1,0 +1,20 @@
+{
+    "api": "1",
+    "type": "anime",
+    "name": "blbl",
+    "version": "1.0",
+    "muliSources": true,
+    "useWebview": true,
+    "useNativePlayer": true,
+    "usePost": false,
+    "useLegacyParser": false,
+    "userAgent": "",
+    "baseURL": "https://www.blbl.tv/",
+    "searchURL": "https://www.blbl.tv/index.php/vod/search.html?wd=@keyword",
+    "searchList": "//div[@class='module-card-item module-item']",
+    "searchName": "//div[@class='module-card-item-title']",
+    "searchResult": "//a[@class='module-card-item-poster']",
+    "chapterRoads": "//div[@class='module-play-list']",
+    "chapterResult": "//a[@class='module-play-list-link']",
+    "referer": ""
+}
