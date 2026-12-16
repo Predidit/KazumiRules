@@ -1,0 +1,20 @@
+{
+  "api": "5",
+  "type": "anime",
+  "name": "MiFun",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://ios.mifun.org/",
+  "searchURL": "https://ios.mifun.org/vodsearch/?wd=@keyword",
+  "searchList": "//*[contains(@class,'hl-item-content')]/*[contains(@class,'hl-item-title')]",
+  "searchName": "//a",
+  "searchResult": "//a",
+  "chapterRoads": "//*[contains(@class,'hl-tabs-box')]//*[contains(@class,'hl-list-wrap')]",
+  "chapterResult": "//a[contains(@href,'/vodplay/')]"
+}
