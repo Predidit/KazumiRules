@@ -17,7 +17,7 @@
   "searchResult": "",
   "chapterRoads": "",
   "chapterResult": "",
-  "referer": "https://lzizy.net/",
+  "referer": "",
   "searchMode": "api",
   "chapterMode": "api",
   "searchApiConfig": {
@@ -26,7 +26,6 @@
       "url": "https://lzizy.net/api.php/provide/vod/",
       "headers": {
         "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Referer": "https://lzizy.net/"
       },
       "query": {
@@ -44,7 +43,6 @@
       "url": "https://lzizy.net/api.php/provide/vod/",
       "headers": {
         "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Referer": "https://lzizy.net/"
       },
       "query": {
