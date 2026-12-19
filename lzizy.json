@@ -8,7 +8,7 @@
   "useNativePlayer": true,
   "usePost": false,
   "useLegacyParser": false,
-  "adBlocker": false,
+  "adBlocker": true,
   "userAgent": "",
   "baseURL": "https://lzizy.net/",
   "searchURL": "",
