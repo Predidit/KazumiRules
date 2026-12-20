@@ -2,7 +2,7 @@
   "api": "9",
   "type": "anime",
   "name": "mgnacg",
-  "version": "1.2",
+  "version": "1.3",
   "muliSources": true,
   "useWebview": true,
   "useNativePlayer": true,
@@ -10,27 +10,36 @@
   "useLegacyParser": false,
   "adBlocker": false,
   "userAgent": "",
-  "baseURL": "https://www.mgnacg.com/media/",
+  "baseURL": "https://www.mgnacg.com/",
   "searchURL": "",
   "searchMode": "api",
-  "chapterMode": "xpath",
+  "chapterMode": "api",
   "searchApiConfig": {
     "request": {
       "method": "GET",
-      "url": "https://www.mgnacg.com/index.php/ajax/suggest",
+      "url": "https://www.mgnacg.com/api/v1/anime",
       "query": {
-        "mid": "1",
-        "wd": "@keyword"
+        "q": "@keyword"
       }
     },
-    "listPath": "$.list[*]",
-    "namePath": "$.name",
+    "listPath": "$.items[*]",
+    "namePath": "$.title",
     "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.mgnacg.com/api/v1/anime/@source"
+    },
+    "roadsPath": "",
+    "episodeNamePath": "$.title",
+    "episodeUrlPath": "$.ep_no",
+    "episodePage": {
+      "url": "https://www.mgnacg.com/play/@source/@episodeUrl"
+    }
   },
   "searchList": "",
   "searchName": "",
   "searchResult": "",
-  "chapterRoads": "//ul[@class='anthology-list-play size']",
-  "chapterResult": ".//li/a",
   "referer": ""
 }
